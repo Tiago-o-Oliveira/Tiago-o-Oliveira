@@ -16,8 +16,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## Quick Resume
-- 🔋Future Electronics Engineer;
-- 💻 Hardware and Firmware Developer;
+- 🔋Electronics Engineer;
+- 💻 Hardware and Firmware Architech;
 - 🔭 Passionate about photography and astronomy 📷;
 - 🇧🇷 Made in Brazil;
 - 🔬 Undergraduate Researcher at ELM and Digital Circuits.
